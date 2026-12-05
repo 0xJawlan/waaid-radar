@@ -1,5 +1,6 @@
 {
  "health": {
+  "consecutive_failures": 1,
   "last_count": 197
  },
  "meta": {
